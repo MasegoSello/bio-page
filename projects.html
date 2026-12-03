@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masego's Bio Page</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        .navbar {
+            display: flex;
+            background-color: #3a3a3a;
+            padding: 16px;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .nav-link {
+            color: #16b2ce;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+        }
+
+        .nav-link:hover {
+            background-color: #b00875;
+            border-radius: 5px;
+        }
+
+        .active {
+            border-bottom: 3px solid #10b8e6;
+        }
+
+        section {
+            padding: 30px;
+            min-height: 200px;
+            scroll-margin-top: 10px;
+        }
+
+        #home {
+            background-color: #17b2d4;
+        }
+
+        #about {
+            background-color: #1c9cc7;
+        }
+
+        #projects {
+            background-color: #12abde;
+        }
+
+        #contact {
+            background-color: #17abd4;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+ .nav-link {
+    padding: 12px 16px;
+    width: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<nav aria-label="Main navigation">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="projects.html" class="nav-link active">Projects</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+</nav>
+
+<section id="projects">
+    <h2>My Skills</h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+        <li>JavaScript</li>
+        <li>Python Programming</li>
+        <li>Web Development</li>
+        <li>System Development</li>
+        <li>Database Management</li>
+        
+    </ul>
+
+
+
+</section>
+
+</body>
+</html>

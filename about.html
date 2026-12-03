@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masego's Bio Page</title>
+    <link rel="stylesheet" href="style.css">
+     <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        .navbar {
+            display: flex;
+            background-color: #3a3a3a;
+            padding: 16px;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .nav-link {
+            color: #1fbadd;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+        }
+
+        .nav-link:hover {
+            background-color: #ca0d7e;
+            border-radius: 5px;
+        }
+
+        .active {
+            border-bottom: 3px solid #24d4dd;
+        }
+
+        section {
+            padding: 30px;
+            min-height: 200px;
+            scroll-margin-top: 10px;
+        }
+
+        #home {
+            background-color: #0a92b4;
+        }
+
+        #about {
+            background-color: #15adcc;
+        }
+
+        #projects {
+            background-color: #10bbce;
+        }
+
+        #contact {
+            background-color: #15b0c1;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+ .nav-link {
+    padding: 12px 16px;
+    width: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+    </style>
+</head>
+<body>
+ 
+<nav aria-label="Main navigation">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="projects.html" class="nav-link">Projects</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+</nav>
+  
+    <section id="about">
+        <h2>About Computer Academy</h2>
+
+        <p>
+            At Computer Academy, we are dedicated to empowering
+            the next generation of innovators through comprehensive
+            programming education. Our mission is to bridge the gap
+            between high school and university, providing learners
+            with the foundational skills they need to excel in the
+            rapidly evolving world of technology.
+        </p>
+
+        <h3>What to Know</h3>
+
+        <ol>
+            <li>Coding Experience</li>
+            <li>Problem Solving</li>
+            <li>Planning and Design</li>
+            <li>Real-World Skills</li>
+        </ol>
+    </section> 
+</body>
+</html>
